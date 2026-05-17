@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>נוריאל חורי | ייעוץ עסקי, ביקורת והחזרי מס</title>
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --accent-color: #38b2ac;
+            --text-dark: #2d3748;
+            --text-light: #4a5568;
+            --bg-light: #f7fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #319795;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--primary-color);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            border-top: 4px solid var(--accent-color);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+        }
+
+        /* Value Proposition / About */
+        .value-prop {
+            background-color: white;
+            padding: 80px 20px;
+        }
+
+        .value-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .value-content p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        /* Contact Form */
+        .contact {
+            padding: 80px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+
+        .contact form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input, .contact textarea {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .contact button {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contact button:hover {
+            background-color: #319795;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #152b4a;
+            color: #cbd5e0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>הופכים מספרים לאסטרטגיה מנצחת</h1>
+        <p>שירותי ייעוץ עסקי, ביקורת פנימית והחזרי מס בסטנדרט הגבוה ביותר. שקיפות, דיוק, וטכנולוגיה מתקדמת שעובדת בשבילך.</p>
+        <a href="#contact" class="btn">לפגישת ייעוץ ללא התחייבות</a>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services">
+        <h2 class="section-title">המומחיות שלנו</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <h3>ייעוץ עסקי ופיננסי</h3>
+                <p>בניית מודלים כלכליים, ניתוח דוחות, וניהול תזרים מזומנים. אנו משתמשים בכלים אנליטיים מתקדמים ואוטומציה כדי להעניק לעסק שלך יתרון תחרותי אמיתי.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>החזרי מס לשכירים ועצמאיים</h3>
+                <p>בדיקת זכאות קפדנית המבטיחה מיצוי זכויות מלא מול רשות המיסים. טיפול מלא מא' ועד ת' כדי שהכסף שלך יחזור אליך במהירות ובבטחה.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>שירותי ביקורת</h3>
+                <p>סטנדרט ביקורת בלתי מתפשר. סקירת מערכות, איתור חריגות בפקודות יומן באמצעות כלי AI, ווידאו עמידה מלאה בדרישות הרגולציה.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-prop">
+        <div class="value-content">
+            <h2 class="section-title">למה לבחור בנו?</h2>
+            <p>העולם הפיננסי עובר מהפכה, וכדי להוביל צריך יותר מרק היכרות עם התקינה החשבונאית. אנו מביאים את הסטנדרטים המחמירים של פירמות הביקורת הגדולות בעולם, ומשלבים אותם עם היכולות של בינה מלאכותית וניקוי נתונים.</p>
+            <p>התוצאה? ביקורת מהירה יותר, החזרי מס מדויקים יותר, וייעוץ עסקי שמבוסס על נתוני אמת ולא על תחושות בטן.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <h2 style="margin-bottom: 30px;">בואו נדבר על המספרים שלכם</h2>
+        <form action="#" method="POST">
+            <input type="text" placeholder="שם מלא" required>
+            <input type="email" placeholder="דואר אלקטרוני" required>
+            <input type="tel" placeholder="טלפון" required>
+            <textarea rows="4" placeholder="איך נוכל לעזור? (ייעוץ / מס / ביקורת)" required></textarea>
+            <button type="submit">שלח פנייה</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 נוריאל חורי - שירותים פיננסיים. כל הזכויות שמורות.</p>
+    </footer>
+
+</body>
+</html>
